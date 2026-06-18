@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hyperlocal</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Local help, on demand</string>
+
+    <!-- Role selection -->
+    <string name="role_select_title">How will you use Hyperlocal?</string>
+    <string name="role_customer_title">I need a service</string>
+    <string name="role_customer_desc">Book electricians, tutors, cleaners and more</string>
+    <string name="role_provider_title">I provide a service</string>
+    <string name="role_provider_desc">Get matched with customers near you</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Log in to continue</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_password">Password</string>
+    <string name="action_login">Log In</string>
+    <string name="action_no_account">Don\'t have an account? Sign up</string>
+    <string name="error_email_required">Email is required</string>
+    <string name="error_email_invalid">Enter a valid email address</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_password_short">Password must be at least 8 characters</string>
+    <string name="error_login_failed">Incorrect email or password</string>
+    <string name="error_network">Couldn\'t reach the server. Check your connection.</string>
+
+    <!-- Register -->
+    <string name="register_title">Create your account</string>
+    <string name="register_subtitle_customer">Sign up as a customer</string>
+    <string name="register_subtitle_provider">Sign up as a service provider</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_phone">Phone number</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="action_register">Create Account</string>
+    <string name="action_have_account">Already have an account? Log in</string>
+    <string name="error_name_required">Name is required</string>
+    <string name="error_phone_required">Phone number is required</string>
+    <string name="error_phone_invalid">Enter a valid 10-digit phone number</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_email_taken">An account with this email already exists</string>
+
+    <!-- Generic -->
+    <string name="action_retry">Retry</string>
+    <string name="loading">Please wait…</string>
+    <string name="action_logout">Log out</string>
+    <string name="main_placeholder_welcome">Welcome, %1$s</string>
+    <string name="main_placeholder_role">Role: %1$s</string>
+</resources>
